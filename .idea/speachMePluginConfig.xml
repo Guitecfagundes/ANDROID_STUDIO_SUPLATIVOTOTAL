@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SpeachMePersistentService">
+    <option name="autoCompleteMode" value="All speaches" />
+    <option name="screenPerformRecording" value="Limited bandwidth" />
+    <option name="speachPrefix" value="spm" />
+    <option name="stepPrefix" value="step" />
+    <option name="visibiliteCours" value="Public" />
+  </component>
+</project>
